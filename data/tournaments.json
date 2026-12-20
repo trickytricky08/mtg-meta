@@ -1,9 +1,9 @@
 {
   "dataKind": "goldfish-tournaments",
-  "retrieved": "2026-12-13",
+  "retrieved": "2026-12-20",
   "source": {
     "name": "MTGGoldfish",
-    "retrieved": "2026-12-13",
+    "retrieved": "2026-12-20",
     "pages": [
       "https://www.mtggoldfish.com/tournaments/standard",
       "https://www.mtggoldfish.com/tournaments/modern",
@@ -13,1751 +13,561 @@
   "notes": "Events are the recent Standard, Modern, and Pioneer tournaments linked from MTGGoldfish's format tournament lists. top8 is the first eight decks in the order Goldfish printed them, and it is shorter when the page lists fewer than eight. place is the Place cell text. winner is present only when a row is marked 1st. League pages usually show records such as 5 - 0 for several players and no 1st, so those events omit winner. archetype is the deck label on that row; Goldfish sometimes prints a color code such as UB instead of an archetype title, and those labels are kept as printed. archetypeBreakdown counts those labels inside top8. goldfishUrl is the deck or tournament page Goldfish linked. Fields Goldfish did not show are omitted. This file is not the paper metagame snapshot in meta.json.",
   "events": [
     {
-      "id": "68772",
-      "name": "Modern Challenge 32 2026-12-13",
+      "id": "68903",
+      "name": "Modern Challenge 32 2026-12-20",
       "format": "modern",
-      "date": "2026-12-13",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68772",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1312861753",
-      "winner": {
-        "place": "1st",
-        "archetype": "Goryo's Vengeance",
-        "player": "Redman1034",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8072039"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "Goryo's Vengeance",
-          "player": "Redman1034",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072039"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Dimir Midrange",
-          "player": "ETBJezus",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072034"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Belcher",
-          "player": "E90_DeliveryBoy",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072035"
-        },
-        {
-          "place": "4th",
-          "archetype": "Belcher",
-          "player": "bugzbugs",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072042"
-        },
-        {
-          "place": "5th",
-          "archetype": "Grixis Reanimator",
-          "player": "yolad",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072038"
-        },
-        {
-          "place": "6th",
-          "archetype": "Boros Energy",
-          "player": "caquaa",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072014"
-        },
-        {
-          "place": "7th",
-          "archetype": "4c Control",
-          "player": "katuo079595",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072023"
-        },
-        {
-          "place": "8th",
-          "archetype": "WU",
-          "player": "nahuel10",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072024"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Belcher",
-          "count": 2
-        },
-        {
-          "archetype": "4c Control",
-          "count": 1
-        },
-        {
-          "archetype": "Boros Energy",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Goryo's Vengeance",
-          "count": 1
-        },
-        {
-          "archetype": "Grixis Reanimator",
-          "count": 1
-        },
-        {
-          "archetype": "WU",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68781",
-      "name": "Modern Challenge 32 2026-12-13",
-      "format": "modern",
-      "date": "2026-12-13",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68781",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1312861758",
-      "winner": {
-        "place": "1st",
-        "archetype": "Eldrazi Tron",
-        "player": "LegacyGrinder",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8072408"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "Eldrazi Tron",
-          "player": "LegacyGrinder",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072408"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Eldrazi Tron",
-          "player": "_Elfkid_",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072410"
-        },
-        {
-          "place": "3rd",
-          "archetype": "UBR",
-          "player": "manohito",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072415"
-        },
-        {
-          "place": "4th",
-          "archetype": "Through the Breach",
-          "player": "Rudokant",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072411"
-        },
-        {
-          "place": "5th",
-          "archetype": "Goryo's Vengeance",
-          "player": "Manuel_Danninger",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072409"
-        },
-        {
-          "place": "6th",
-          "archetype": "Amulet Titan",
-          "player": "axelino",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072420"
-        },
-        {
-          "place": "7th",
-          "archetype": "Dimir Midrange",
-          "player": "St1ffler",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072427"
-        },
-        {
-          "place": "8th",
-          "archetype": "Lantern",
-          "player": "Taddy_99",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072423"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Eldrazi Tron",
-          "count": 2
-        },
-        {
-          "archetype": "Amulet Titan",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Goryo's Vengeance",
-          "count": 1
-        },
-        {
-          "archetype": "Lantern",
-          "count": 1
-        },
-        {
-          "archetype": "Through the Breach",
-          "count": 1
-        },
-        {
-          "archetype": "UBR",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68769",
-      "name": "Modern League 2026-12-13",
-      "format": "modern",
-      "date": "2026-12-13",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68769",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Grixis Control",
-          "player": "Air_Atraxa",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072434"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Ruby Storm",
-          "player": "cs2376jr",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072435"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Belcher",
-          "player": "E90_DeliveryBoy",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072265"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "BR",
-          "player": "GabbaGandalf",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072436"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Boros Energy",
-          "player": "HAKUmtg7gLmn",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071839"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Eldrazi Tron",
-          "player": "Haricot-Rouge",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072196"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Boros Ponza",
-          "player": "jbl2311",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072195"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Grixis Reanimator",
-          "player": "Mazzakre",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072500"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Belcher",
-          "count": 1
-        },
-        {
-          "archetype": "Boros Energy",
-          "count": 1
-        },
-        {
-          "archetype": "Boros Ponza",
-          "count": 1
-        },
-        {
-          "archetype": "BR",
-          "count": 1
-        },
-        {
-          "archetype": "Eldrazi Tron",
-          "count": 1
-        },
-        {
-          "archetype": "Grixis Control",
-          "count": 1
-        },
-        {
-          "archetype": "Grixis Reanimator",
-          "count": 1
-        },
-        {
-          "archetype": "Ruby Storm",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68773",
-      "name": "Pioneer League 2026-12-13",
-      "format": "pioneer",
-      "date": "2026-12-13",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68773",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1311353",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Bant Scapeshift",
-          "player": "AugustRush",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072191"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Abzan Greasefang",
-          "player": "Happy_Orc",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072264"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Izzet Lessons",
-          "player": "I-z",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072192"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Abzan Greasefang",
-          "player": "rushi_00",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072432"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Abzan Greasefang",
-          "player": "Triskaidekaphile",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072497"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Orzhov Greasefang",
-          "player": "zacardys",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072048"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Abzan Greasefang",
-          "count": 3
-        },
-        {
-          "archetype": "Bant Scapeshift",
-          "count": 1
-        },
-        {
-          "archetype": "Izzet Lessons",
-          "count": 1
-        },
-        {
-          "archetype": "Orzhov Greasefang",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68767",
-      "name": "Standard League 2026-12-13",
-      "format": "standard",
-      "date": "2026-12-13",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68767",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1311361",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "4c Sacrifice",
-          "player": "Mindartis",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071785"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Dimir Reanimator",
-          "player": "tarkanmag",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072345"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Control",
-          "player": "TheSandwichKing",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071813"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Selesnya Aggro",
-          "player": "YAK9k",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071814"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "4c Control",
-          "count": 1
-        },
-        {
-          "archetype": "4c Sacrifice",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Reanimator",
-          "count": 1
-        },
-        {
-          "archetype": "Selesnya Aggro",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68751",
-      "name": "Modern Challenge 16 2026-12-12",
-      "format": "modern",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68751",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-16-2026-12-1212861745",
-      "winner": {
-        "place": "1st",
-        "archetype": "Affinity",
-        "player": "Azzay0",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8071063"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "Affinity",
-          "player": "Azzay0",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071063"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Affinity",
-          "player": "sioutis_kk",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071077"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Grixis Midrange",
-          "player": "Venom01",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071078"
-        },
-        {
-          "place": "4th",
-          "archetype": "WU",
-          "player": "GigaChadSigmaMale",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071073"
-        },
-        {
-          "place": "5th",
-          "archetype": "Grixis Reanimator",
-          "player": "bubblywubblytubbler",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071075"
-        },
-        {
-          "place": "6th",
-          "archetype": "UR",
-          "player": "Suechtler",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071059"
-        },
-        {
-          "place": "7th",
-          "archetype": "Merfolk",
-          "player": "Lager_in_the_Wild",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071061"
-        },
-        {
-          "place": "8th",
-          "archetype": "Indomitable Creativity",
-          "player": "WhiteNinja",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071079"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Affinity",
-          "count": 2
-        },
-        {
-          "archetype": "Grixis Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Grixis Reanimator",
-          "count": 1
-        },
-        {
-          "archetype": "Indomitable Creativity",
-          "count": 1
-        },
-        {
-          "archetype": "Merfolk",
-          "count": 1
-        },
-        {
-          "archetype": "UR",
-          "count": 1
-        },
-        {
-          "archetype": "WU",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68749",
-      "name": "Modern Challenge 32 2026-12-12",
-      "format": "modern",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68749",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1212861744",
+      "date": "2026-12-20",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68903",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-2012862652",
       "winner": {
         "place": "1st",
         "archetype": "Living End",
-        "player": "MeninooNey",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8071001"
+        "player": "Lord_Beerus",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8078403"
       },
       "top8": [
         {
           "place": "1st",
           "archetype": "Living End",
-          "player": "MeninooNey",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071001"
+          "player": "Lord_Beerus",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078403"
         },
         {
           "place": "2nd",
-          "archetype": "Boros Energy",
-          "player": "Tuzlo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070999"
+          "archetype": "Affinity",
+          "player": "Arcbound_Papi",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078408"
         },
         {
           "place": "3rd",
-          "archetype": "Boros Energy",
-          "player": "caquaa",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070974"
+          "archetype": "Goryo's Vengeance",
+          "player": "peter780108",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078402"
         },
         {
           "place": "4th",
-          "archetype": "Amulet Titan",
-          "player": "reidq7",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071000"
+          "archetype": "Mono-Black Midrange",
+          "player": "Selfeisek",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078404"
         },
         {
           "place": "5th",
-          "archetype": "WU",
-          "player": "nahuel10",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070982"
+          "archetype": "Boros Prowess",
+          "player": "qbturtle15",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078394"
         },
         {
           "place": "6th",
-          "archetype": "Eldrazi Tron",
-          "player": "Odin2015",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071002"
-        },
-        {
-          "place": "7th",
-          "archetype": "Eldrazi Tron",
-          "player": "Jumba",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070986"
-        },
-        {
-          "place": "8th",
-          "archetype": "Goryo's Vengeance",
-          "player": "Evariel",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070987"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Boros Energy",
-          "count": 2
-        },
-        {
-          "archetype": "Eldrazi Tron",
-          "count": 2
-        },
-        {
-          "archetype": "Amulet Titan",
-          "count": 1
-        },
-        {
-          "archetype": "Goryo's Vengeance",
-          "count": 1
-        },
-        {
-          "archetype": "Living End",
-          "count": 1
-        },
-        {
-          "archetype": "WU",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68764",
-      "name": "Modern Challenge 32 2026-12-12",
-      "format": "modern",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68764",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1212861749",
-      "winner": {
-        "place": "1st",
-        "archetype": "Amulet Titan",
-        "player": "VitorCarvalho01",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8071753"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "Amulet Titan",
-          "player": "VitorCarvalho01",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071753"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Mono-Black Midrange",
-          "player": "Craig_Long123",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071756"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Dimir Midrange",
-          "player": "ETBJezus",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071745"
-        },
-        {
-          "place": "4th",
-          "archetype": "WU",
-          "player": "_BigMom_",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071759"
-        },
-        {
-          "place": "5th",
-          "archetype": "Eldrazi Tron",
-          "player": "Odin2015",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071754"
-        },
-        {
-          "place": "6th",
-          "archetype": "Dimir Midrange",
-          "player": "Zoob5555",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071734"
-        },
-        {
-          "place": "7th",
-          "archetype": "Boros Energy",
-          "player": "Nougatygoodness",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071757"
-        },
-        {
-          "place": "8th",
-          "archetype": "WU",
-          "player": "nahuel10",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071733"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Dimir Midrange",
-          "count": 2
-        },
-        {
-          "archetype": "WU",
-          "count": 2
-        },
-        {
-          "archetype": "Amulet Titan",
-          "count": 1
-        },
-        {
-          "archetype": "Boros Energy",
-          "count": 1
-        },
-        {
-          "archetype": "Eldrazi Tron",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Black Midrange",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68741",
-      "name": "Modern League 2026-12-12",
-      "format": "modern",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68741",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-1211337",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "WURG",
-          "player": "big6ybois",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072110"
-        },
-        {
-          "place": "5 - 0",
           "archetype": "Dimir Midrange",
           "player": "CarlosZ",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071627"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Affinity",
-          "player": "Edoz13",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071398"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Affinity",
-          "player": "HDG_BorisE",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070823"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "The Rock",
-          "player": "HomelessWizard",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071598"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "BR",
-          "player": "InfiniteHS",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070853"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "BG",
-          "player": "jontih",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072111"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Golgari Elves",
-          "player": "Jrcitizen",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071628"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Affinity",
-          "count": 2
-        },
-        {
-          "archetype": "BG",
-          "count": 1
-        },
-        {
-          "archetype": "BR",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Golgari Elves",
-          "count": 1
-        },
-        {
-          "archetype": "The Rock",
-          "count": 1
-        },
-        {
-          "archetype": "WURG",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68771",
-      "name": "Pioneer Challenge 16 2026-12-12",
-      "format": "pioneer",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68771",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-12-1212861752",
-      "winner": {
-        "place": "1st",
-        "archetype": "BRG",
-        "player": "MatheusPonciano",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8071907"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "BRG",
-          "player": "MatheusPonciano",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071907"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Dimir Aggro",
-          "player": "Strongmind",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071922"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Jund Sacrifice",
-          "player": "totemsilence",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071903"
-        },
-        {
-          "place": "4th",
-          "archetype": "Golgari Midrange",
-          "player": "Arianne",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071899"
-        },
-        {
-          "place": "5th",
-          "archetype": "Temur Lessons",
-          "player": "giraffesarentreal",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071915"
-        },
-        {
-          "place": "6th",
-          "archetype": "Mono-White Humans",
-          "player": "sandydogmtg",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071898"
-        },
-        {
-          "place": "7th",
-          "archetype": "UR",
-          "player": "kobayui",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071906"
-        },
-        {
-          "place": "8th",
-          "archetype": "Grixis Indomitable Creativity",
-          "player": "PaulArcher",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071916"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "BRG",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Aggro",
-          "count": 1
-        },
-        {
-          "archetype": "Golgari Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Grixis Indomitable Creativity",
-          "count": 1
-        },
-        {
-          "archetype": "Jund Sacrifice",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-White Humans",
-          "count": 1
-        },
-        {
-          "archetype": "Temur Lessons",
-          "count": 1
-        },
-        {
-          "archetype": "UR",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68745",
-      "name": "Pioneer League 2026-12-12",
-      "format": "pioneer",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68745",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1211353",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Temur Lessons",
-          "player": "CHILLEDADED",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071613"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Grixis Indomitable Creativity",
-          "player": "JackActual",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070810"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Abzan Greasefang",
-          "player": "Lucaszadra0",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070863"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Grixis Indomitable Creativity",
-          "player": "Manuel_Danninger",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071030"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Azorius Control",
-          "player": "Wurst_",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071614"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Mono-White Humans",
-          "player": "_Cygnus",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071762"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Grixis Indomitable Creativity",
-          "count": 2
-        },
-        {
-          "archetype": "Abzan Greasefang",
-          "count": 1
-        },
-        {
-          "archetype": "Azorius Control",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-White Humans",
-          "count": 1
-        },
-        {
-          "archetype": "Temur Lessons",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68762",
-      "name": "Standard Challenge 16 2026-12-12",
-      "format": "standard",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68762",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1212861748",
-      "winner": {
-        "place": "1st",
-        "archetype": "4c Control",
-        "player": "Rarian",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8071527"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "4c Control",
-          "player": "Rarian",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071527"
-        },
-        {
-          "place": "2nd",
-          "archetype": "WB",
-          "player": "SoulStrong",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071534"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Jund Sacrifice",
-          "player": "fireflymylove",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071552"
-        },
-        {
-          "place": "4th",
-          "archetype": "Azorius Momo",
-          "player": "oosunq",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071532"
-        },
-        {
-          "place": "5th",
-          "archetype": "Selesnya Landfall",
-          "player": "mw_94gA",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071536"
-        },
-        {
-          "place": "6th",
-          "archetype": "Izzet Spellementals",
-          "player": "Denisevich",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071554"
-        },
-        {
-          "place": "7th",
-          "archetype": "WB",
-          "player": "totemsilence",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071535"
-        },
-        {
-          "place": "8th",
-          "archetype": "4c Control",
-          "player": "unagieel",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071528"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "4c Control",
-          "count": 2
-        },
-        {
-          "archetype": "WB",
-          "count": 2
-        },
-        {
-          "archetype": "Azorius Momo",
-          "count": 1
-        },
-        {
-          "archetype": "Izzet Spellementals",
-          "count": 1
-        },
-        {
-          "archetype": "Jund Sacrifice",
-          "count": 1
-        },
-        {
-          "archetype": "Selesnya Landfall",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68747",
-      "name": "Standard League 2026-12-12",
-      "format": "standard",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68747",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1211361",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Lifegain",
-          "player": "Gxs3v3n",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071397"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Sacrifice",
-          "player": "HirataZ",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071129"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Sacrifice",
-          "player": "HirataZ",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071561"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Control",
-          "player": "IanHoff",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071660"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Control",
-          "player": "jakeyyyypooo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071562"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Azorius Momo",
-          "player": "TheSlickshotGang",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071236"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "WB",
-          "player": "totemsilence",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070862"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Rakdos Lizards",
-          "player": "yeojlil",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071029"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "4c Control",
-          "count": 2
-        },
-        {
-          "archetype": "4c Sacrifice",
-          "count": 2
-        },
-        {
-          "archetype": "Azorius Momo",
-          "count": 1
-        },
-        {
-          "archetype": "Lifegain",
-          "count": 1
-        },
-        {
-          "archetype": "Rakdos Lizards",
-          "count": 1
-        },
-        {
-          "archetype": "WB",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68761",
-      "name": "Standard Showcase Qualifier 2026-12-12",
-      "format": "standard",
-      "date": "2026-12-12",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68761",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-showcase-qualifier-2026-12-1212861722",
-      "winner": {
-        "place": "1st",
-        "archetype": "Dimir Reanimator",
-        "player": "tchuco",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8071509"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "Dimir Reanimator",
-          "player": "tchuco",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071509"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Dimir Control",
-          "player": "Arianne",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071502"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Mono-Red Aggro",
-          "player": "baconator5000",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071497"
-        },
-        {
-          "place": "4th",
-          "archetype": "Bant Airbending Combo",
-          "player": "FunkiMunki",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071495"
-        },
-        {
-          "place": "5th",
-          "archetype": "Mono-Green Landfall",
-          "player": "Ouranos139",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071512"
-        },
-        {
-          "place": "6th",
-          "archetype": "4c Control",
-          "player": "lunaloveee",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071517"
-        },
-        {
-          "place": "7th",
-          "archetype": "Lifegain",
-          "player": "bBelcampo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071523"
-        },
-        {
-          "place": "8th",
-          "archetype": "4c Control",
-          "player": "_Elfkid_",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8071514"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "4c Control",
-          "count": 2
-        },
-        {
-          "archetype": "Bant Airbending Combo",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Control",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Reanimator",
-          "count": 1
-        },
-        {
-          "archetype": "Lifegain",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Green Landfall",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Red Aggro",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68739",
-      "name": "Modern Challenge 32 2026-12-11",
-      "format": "modern",
-      "date": "2026-12-11",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68739",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1112861739",
-      "winner": {
-        "place": "1st",
-        "archetype": "Esper Blink",
-        "player": "RespectTheCat",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8070638"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "Esper Blink",
-          "player": "RespectTheCat",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070638"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Boros Energy",
-          "player": "Dark_Shine",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070648"
-        },
-        {
-          "place": "3rd",
-          "archetype": "WURG",
-          "player": "bcs8995",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070627"
-        },
-        {
-          "place": "4th",
-          "archetype": "WU",
-          "player": "_BigMom_",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070651"
-        },
-        {
-          "place": "5th",
-          "archetype": "Boros Energy",
-          "player": "_Holzi_",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070620"
-        },
-        {
-          "place": "6th",
-          "archetype": "Boros Energy",
-          "player": "celobee",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070623"
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078393"
         },
         {
           "place": "7th",
           "archetype": "Izzet Prowess",
-          "player": "Danielpena397",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070636"
+          "player": "Xsper",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078416"
         },
         {
           "place": "8th",
-          "archetype": "Izzet Prowess",
-          "player": "AgentLion09",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070644"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
           "archetype": "Boros Energy",
-          "count": 3
-        },
-        {
-          "archetype": "Izzet Prowess",
-          "count": 2
-        },
-        {
-          "archetype": "Esper Blink",
-          "count": 1
-        },
-        {
-          "archetype": "WU",
-          "count": 1
-        },
-        {
-          "archetype": "WURG",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68720",
-      "name": "Modern League 2026-12-11",
-      "format": "modern",
-      "date": "2026-12-11",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68720",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-1111337",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "5c Midrange",
-          "player": "Belka28",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070429"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Neobrand",
-          "player": "Belon",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069834"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Eldrazi",
-          "player": "Caduerrerias",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070669"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Esper Blink",
-          "player": "chengyiw",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070151"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Boros Ponza",
-          "player": "GingerGuy83",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070111"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Dimir Midrange",
-          "player": "iL_Tedesco",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070670"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "The Rock",
-          "player": "jontih",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069783"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Living End",
-          "player": "Meltiin",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070562"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "5c Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Boros Ponza",
-          "count": 1
-        },
-        {
-          "archetype": "Dimir Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Eldrazi",
-          "count": 1
-        },
-        {
-          "archetype": "Esper Blink",
-          "count": 1
-        },
-        {
-          "archetype": "Living End",
-          "count": 1
-        },
-        {
-          "archetype": "Neobrand",
-          "count": 1
-        },
-        {
-          "archetype": "The Rock",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68718",
-      "name": "Pioneer League 2026-12-11",
-      "format": "pioneer",
-      "date": "2026-12-11",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68718",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1111353",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Temur Lessons",
-          "player": "BaronOfBacon",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069943"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Temur Lessons",
-          "player": "oosunq",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069749"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Temur Lessons",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "id": "68727",
-      "name": "Standard Challenge 32 2026-12-11",
-      "format": "standard",
-      "date": "2026-12-11",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68727",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-1112861736",
-      "winner": {
-        "place": "1st",
-        "archetype": "4c Control",
-        "player": "Venom01",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8070015"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "4c Control",
           "player": "Venom01",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070015"
-        },
-        {
-          "place": "2nd",
-          "archetype": "4c Sacrifice",
-          "player": "moreno13",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070008"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Lifegain",
-          "player": "LucasG1ggs",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069985"
-        },
-        {
-          "place": "4th",
-          "archetype": "Boros Tokens",
-          "player": "fanahova",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070005"
-        },
-        {
-          "place": "5th",
-          "archetype": "Jund Sacrifice",
-          "player": "SpockVidaLoka",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070001"
-        },
-        {
-          "place": "6th",
-          "archetype": "Azorius Momo",
-          "player": "NathanOfTheGiltLeaf",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070006"
-        },
-        {
-          "place": "7th",
-          "archetype": "Dimir Reanimator",
-          "player": "tchuco",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069993"
-        },
-        {
-          "place": "8th",
-          "archetype": "Lifegain",
-          "player": "ChuChuMTFKR",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070000"
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078423"
         }
       ],
       "archetypeBreakdown": [
         {
-          "archetype": "Lifegain",
-          "count": 2
-        },
-        {
-          "archetype": "4c Control",
+          "archetype": "Affinity",
           "count": 1
         },
         {
-          "archetype": "4c Sacrifice",
+          "archetype": "Boros Energy",
           "count": 1
         },
         {
-          "archetype": "Azorius Momo",
+          "archetype": "Boros Prowess",
           "count": 1
         },
         {
-          "archetype": "Boros Tokens",
+          "archetype": "Dimir Midrange",
           "count": 1
         },
         {
-          "archetype": "Dimir Reanimator",
+          "archetype": "Goryo's Vengeance",
           "count": 1
         },
         {
-          "archetype": "Jund Sacrifice",
+          "archetype": "Izzet Prowess",
+          "count": 1
+        },
+        {
+          "archetype": "Living End",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-Black Midrange",
           "count": 1
         }
       ]
     },
     {
-      "id": "68743",
-      "name": "Standard Challenge 32 2026-12-11",
-      "format": "standard",
-      "date": "2026-12-11",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68743",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-1112861741",
-      "winner": {
-        "place": "1st",
-        "archetype": "UR",
-        "player": "Mormegil_",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8070787"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "UR",
-          "player": "Mormegil_",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070787"
-        },
-        {
-          "place": "2nd",
-          "archetype": "Mono-Red Aggro",
-          "player": "Keeney",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070771"
-        },
-        {
-          "place": "3rd",
-          "archetype": "Dimir Control",
-          "player": "Arianne",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070770"
-        },
-        {
-          "place": "4th",
-          "archetype": "Lifegain",
-          "player": "LucasG1ggs",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070769"
-        },
-        {
-          "place": "5th",
-          "archetype": "Izzet Aggro",
-          "player": "deleon91",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070782"
-        },
-        {
-          "place": "6th",
-          "archetype": "Temur Prowess",
-          "player": "MacIsaac",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070792"
-        },
-        {
-          "place": "7th",
-          "archetype": "Azorius Momo",
-          "player": "padakey",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070780"
-        },
-        {
-          "place": "8th",
-          "archetype": "Azorius Momo",
-          "player": "oosunq",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070774"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Azorius Momo",
-          "count": 2
-        },
-        {
-          "archetype": "Dimir Control",
-          "count": 1
-        },
-        {
-          "archetype": "Izzet Aggro",
-          "count": 1
-        },
-        {
-          "archetype": "Lifegain",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Red Aggro",
-          "count": 1
-        },
-        {
-          "archetype": "Temur Prowess",
-          "count": 1
-        },
-        {
-          "archetype": "UR",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68723",
-      "name": "Standard League 2026-12-11",
-      "format": "standard",
-      "date": "2026-12-11",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68723",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1111361",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "4c Kona",
-          "player": "g-rey2996",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069850"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Sacrifice",
-          "player": "HirataZ",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069893"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Mono-Green Landfall",
-          "player": "indianpancake",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070051"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Jund Sacrifice",
-          "player": "MasterNeo7",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070541"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Azorius Control",
-          "player": "mindslaver909",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070227"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Control",
-          "player": "philipm",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070540"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Azorius Momo",
-          "player": "Ryan_39",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070228"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Sacrifice",
-          "player": "totemsilence",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8070667"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "4c Sacrifice",
-          "count": 2
-        },
-        {
-          "archetype": "4c Control",
-          "count": 1
-        },
-        {
-          "archetype": "4c Kona",
-          "count": 1
-        },
-        {
-          "archetype": "Azorius Control",
-          "count": 1
-        },
-        {
-          "archetype": "Azorius Momo",
-          "count": 1
-        },
-        {
-          "archetype": "Jund Sacrifice",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Green Landfall",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68704",
-      "name": "Modern League 2026-12-10",
+      "id": "68897",
+      "name": "Modern League 2026-12-20",
       "format": "modern",
-      "date": "2026-12-10",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68704",
-      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-1011337",
+      "date": "2026-12-20",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68897",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-2011337",
       "top8": [
         {
           "place": "5 - 0",
-          "archetype": "Mono-Green Eldrazi",
-          "player": "affen_burn23",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069530"
+          "archetype": "G",
+          "player": "Bagoot",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078447"
         },
         {
           "place": "5 - 0",
           "archetype": "WU",
-          "player": "aru_int",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069334"
+          "player": "cgouldner",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078206"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Blue Tron",
+          "player": "Chad_Esq",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078253"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "BR",
+          "player": "darikun",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078426"
         },
         {
           "place": "5 - 0",
           "archetype": "Boros Energy",
-          "player": "ATXroy",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069695"
+          "player": "FishyPhysics",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078209"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Boros Energy",
+          "player": "frankiepeanuts543",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078300"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Yawgmoth",
+          "player": "fullerluke30",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078208"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Izzet Prowess",
+          "player": "Oofloof",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078301"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Boros Energy",
+          "count": 2
+        },
+        {
+          "archetype": "BR",
+          "count": 1
+        },
+        {
+          "archetype": "G",
+          "count": 1
+        },
+        {
+          "archetype": "Izzet Prowess",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-Blue Tron",
+          "count": 1
+        },
+        {
+          "archetype": "WU",
+          "count": 1
+        },
+        {
+          "archetype": "Yawgmoth",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68901",
+      "name": "Pioneer League 2026-12-20",
+      "format": "pioneer",
+      "date": "2026-12-20",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68901",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-2011353",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "BRG",
+          "player": "ATyongmila",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078440"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "WUB",
+          "player": "kanara38204",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078309"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Dimir Self-Bounce",
+          "player": "Nilk02",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078425"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "BRG",
+          "count": 1
+        },
+        {
+          "archetype": "Dimir Self-Bounce",
+          "count": 1
+        },
+        {
+          "archetype": "WUB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68896",
+      "name": "Standard League 2026-12-20",
+      "format": "standard",
+      "date": "2026-12-20",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68896",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-2011361",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "4c Sacrifice",
+          "player": "Elvaan1234",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078202"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "4c Sacrifice",
+          "player": "Elvaan1234",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078321"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Jund Sacrifice",
+          "player": "Isael",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078204"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Sultai Reanimator",
+          "player": "puppey",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078205"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "4c Control",
+          "player": "VampireX_",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078203"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Selesnya Aggro",
+          "player": "ZYX_Jerry",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078322"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "4c Sacrifice",
+          "count": 2
+        },
+        {
+          "archetype": "4c Control",
+          "count": 1
+        },
+        {
+          "archetype": "Jund Sacrifice",
+          "count": 1
+        },
+        {
+          "archetype": "Selesnya Aggro",
+          "count": 1
+        },
+        {
+          "archetype": "Sultai Reanimator",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68881",
+      "name": "Modern Challenge 16 2026-12-19",
+      "format": "modern",
+      "date": "2026-12-19",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68881",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-16-2026-12-1912862644",
+      "winner": {
+        "place": "1st",
+        "archetype": "Affinity",
+        "player": "jessy_samek",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8077529"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Affinity",
+          "player": "jessy_samek",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077529"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Belcher",
+          "player": "bugzbugs",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077548"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Amulet Titan",
+          "player": "Boucha",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077528"
+        },
+        {
+          "place": "4th",
+          "archetype": "Grixis Reanimator",
+          "player": "kattsu",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077546"
+        },
+        {
+          "place": "5th",
+          "archetype": "Lantern",
+          "player": "Taddy_99",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077547"
+        },
+        {
+          "place": "6th",
+          "archetype": "Affinity",
+          "player": "Kihara_Works",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077533"
+        },
+        {
+          "place": "7th",
+          "archetype": "Dimir Midrange",
+          "player": "Force-Of-Will",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077537"
+        },
+        {
+          "place": "8th",
+          "archetype": "Ruby Storm",
+          "player": "unagieel",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077527"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Affinity",
+          "count": 2
+        },
+        {
+          "archetype": "Amulet Titan",
+          "count": 1
+        },
+        {
+          "archetype": "Belcher",
+          "count": 1
+        },
+        {
+          "archetype": "Dimir Midrange",
+          "count": 1
+        },
+        {
+          "archetype": "Grixis Reanimator",
+          "count": 1
+        },
+        {
+          "archetype": "Lantern",
+          "count": 1
+        },
+        {
+          "archetype": "Ruby Storm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68892",
+      "name": "Modern Challenge 32 2026-12-19",
+      "format": "modern",
+      "date": "2026-12-19",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68892",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1912862648",
+      "winner": {
+        "place": "1st",
+        "archetype": "Yawgmoth",
+        "player": "NickBolas90",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8078068"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Yawgmoth",
+          "player": "NickBolas90",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078068"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Izzet Steel-Cutter",
+          "player": "Matts",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078063"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Sam Combo",
+          "player": "_Logic_",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078060"
+        },
+        {
+          "place": "4th",
+          "archetype": "Living End",
+          "player": "Bakjez0ut",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078075"
+        },
+        {
+          "place": "5th",
+          "archetype": "R",
+          "player": "blastoids",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078052"
+        },
+        {
+          "place": "6th",
+          "archetype": "Rakdos Midrange",
+          "player": "Kako_Ferrer",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078077"
+        },
+        {
+          "place": "7th",
+          "archetype": "Living End",
+          "player": "MeninoNey",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078067"
+        },
+        {
+          "place": "8th",
+          "archetype": "Dimir Midrange",
+          "player": "flamedragons2",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078050"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Living End",
+          "count": 2
+        },
+        {
+          "archetype": "Dimir Midrange",
+          "count": 1
+        },
+        {
+          "archetype": "Izzet Steel-Cutter",
+          "count": 1
+        },
+        {
+          "archetype": "R",
+          "count": 1
+        },
+        {
+          "archetype": "Rakdos Midrange",
+          "count": 1
+        },
+        {
+          "archetype": "Sam Combo",
+          "count": 1
+        },
+        {
+          "archetype": "Yawgmoth",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68878",
+      "name": "Modern League 2026-12-19",
+      "format": "modern",
+      "date": "2026-12-19",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68878",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-1911337",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Boros Energy",
+          "player": "alexxactly",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078022"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Ruby Storm",
+          "player": "Arets77",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077734"
         },
         {
           "place": "5 - 0",
           "archetype": "Goryo's Vengeance",
-          "player": "BaronOfBacon",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069531"
+          "player": "avishai-elma",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077925"
         },
         {
           "place": "5 - 0",
           "archetype": "Living End",
           "player": "BranniganLaw",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8068984"
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077735"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Eldrazi",
+          "player": "Chaticus",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077392"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Boros Energy",
+          "player": "darikun",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077978"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Goryo's Vengeance",
+          "player": "deadblob",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078021"
         },
         {
           "place": "5 - 0",
           "archetype": "Affinity",
-          "player": "CliffBoyardee",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069091"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Ruby Storm",
-          "player": "comicbookday",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069694"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Bant Midrange",
-          "player": "dayodemayo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069118"
+          "player": "dramaticRoyalty",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077924"
         }
       ],
       "archetypeBreakdown": [
         {
+          "archetype": "Boros Energy",
+          "count": 2
+        },
+        {
+          "archetype": "Goryo's Vengeance",
+          "count": 2
+        },
+        {
           "archetype": "Affinity",
           "count": 1
         },
         {
-          "archetype": "Bant Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Boros Energy",
-          "count": 1
-        },
-        {
-          "archetype": "Goryo's Vengeance",
+          "archetype": "Eldrazi",
           "count": 1
         },
         {
@@ -1765,7 +575,367 @@
           "count": 1
         },
         {
-          "archetype": "Mono-Green Eldrazi",
+          "archetype": "Ruby Storm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68899",
+      "name": "Pioneer Challenge 16 2026-12-19",
+      "format": "pioneer",
+      "date": "2026-12-19",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68899",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-12-1912862651",
+      "winner": {
+        "place": "1st",
+        "archetype": "Temur Lessons",
+        "player": "blastoids",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8078255"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Temur Lessons",
+          "player": "blastoids",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078255"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Golgari Midrange",
+          "player": "Arianne",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078256"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Abzan Greasefang",
+          "player": "rosici0700",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078265"
+        },
+        {
+          "place": "4th",
+          "archetype": "UR",
+          "player": "hauterho",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078260"
+        },
+        {
+          "place": "5th",
+          "archetype": "UR",
+          "player": "BONK101",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078274"
+        },
+        {
+          "place": "6th",
+          "archetype": "Temur Lessons",
+          "player": "Denisevich",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078281"
+        },
+        {
+          "place": "7th",
+          "archetype": "UG",
+          "player": "ShadowTitan1",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078264"
+        },
+        {
+          "place": "8th",
+          "archetype": "Azorius Control",
+          "player": "iaky91",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078266"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Temur Lessons",
+          "count": 2
+        },
+        {
+          "archetype": "UR",
+          "count": 2
+        },
+        {
+          "archetype": "Abzan Greasefang",
+          "count": 1
+        },
+        {
+          "archetype": "Azorius Control",
+          "count": 1
+        },
+        {
+          "archetype": "Golgari Midrange",
+          "count": 1
+        },
+        {
+          "archetype": "UG",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68877",
+      "name": "Pioneer League 2026-12-19",
+      "format": "pioneer",
+      "date": "2026-12-19",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68877",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1911353",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Grixis Indomitable Creativity",
+          "player": "Manuel_Danninger",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077388"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Grixis Indomitable Creativity",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68890",
+      "name": "Standard Challenge 16 2026-12-19",
+      "format": "standard",
+      "date": "2026-12-19",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68890",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1912862647",
+      "winner": {
+        "place": "1st",
+        "archetype": "Azorius Momo",
+        "player": "Atagomax",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8077864"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Azorius Momo",
+          "player": "Atagomax",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077864"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Boros Dwarves",
+          "player": "MangledMeta",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077867"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Mono-White Enchantments",
+          "player": "Tarapiatapioco",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077865"
+        },
+        {
+          "place": "4th",
+          "archetype": "Jund Sacrifice",
+          "player": "MatheusPonciano",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077851"
+        },
+        {
+          "place": "5th",
+          "archetype": "Dimir Reanimator",
+          "player": "Diem4x",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077846"
+        },
+        {
+          "place": "6th",
+          "archetype": "Jund Sacrifice",
+          "player": "duanceyao",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077849"
+        },
+        {
+          "place": "7th",
+          "archetype": "Jund Sacrifice",
+          "player": "SpockVidaLoka",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077856"
+        },
+        {
+          "place": "8th",
+          "archetype": "Boros Aggro",
+          "player": "__OVC__",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077845"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Jund Sacrifice",
+          "count": 3
+        },
+        {
+          "archetype": "Azorius Momo",
+          "count": 1
+        },
+        {
+          "archetype": "Boros Aggro",
+          "count": 1
+        },
+        {
+          "archetype": "Boros Dwarves",
+          "count": 1
+        },
+        {
+          "archetype": "Dimir Reanimator",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-White Enchantments",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68876",
+      "name": "Standard League 2026-12-19",
+      "format": "standard",
+      "date": "2026-12-19",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68876",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1911361",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Green Landfall",
+          "player": "BasedCloy",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078016"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Izzet Maestro",
+          "player": "Boland",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077323"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Lifegain",
+          "player": "Burkoon",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8078211"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "WB",
+          "player": "lmly",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077945"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Selesnya Aggro",
+          "player": "sharpaxe",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077731"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "4c Control",
+          "player": "Tian_tian",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077944"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "4c Control",
+          "count": 1
+        },
+        {
+          "archetype": "Izzet Maestro",
+          "count": 1
+        },
+        {
+          "archetype": "Lifegain",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-Green Landfall",
+          "count": 1
+        },
+        {
+          "archetype": "Selesnya Aggro",
+          "count": 1
+        },
+        {
+          "archetype": "WB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68870",
+      "name": "Modern Challenge 32 2026-12-18",
+      "format": "modern",
+      "date": "2026-12-18",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68870",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1812862638",
+      "winner": {
+        "place": "1st",
+        "archetype": "Ruby Storm",
+        "player": "Nuserdog",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8077073"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Ruby Storm",
+          "player": "Nuserdog",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077073"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Abzan Blink",
+          "player": "aspiringspike",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077064"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Amulet Titan",
+          "player": "izzy-wilde",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077083"
+        },
+        {
+          "place": "4th",
+          "archetype": "Grixis Reanimator",
+          "player": "JhonnySeJugar",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077082"
+        },
+        {
+          "place": "5th",
+          "archetype": "4c Thud",
+          "player": "hellisreal",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077092"
+        },
+        {
+          "place": "6th",
+          "archetype": "WU",
+          "player": "Gerardo94",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077070"
+        },
+        {
+          "place": "7th",
+          "archetype": "Boros Energy",
+          "player": "Scorpion100",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077079"
+        },
+        {
+          "place": "8th",
+          "archetype": "Boros Energy",
+          "player": "fazparte",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077081"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Boros Energy",
+          "count": 2
+        },
+        {
+          "archetype": "4c Thud",
+          "count": 1
+        },
+        {
+          "archetype": "Abzan Blink",
+          "count": 1
+        },
+        {
+          "archetype": "Amulet Titan",
+          "count": 1
+        },
+        {
+          "archetype": "Grixis Reanimator",
           "count": 1
         },
         {
@@ -1779,214 +949,196 @@
       ]
     },
     {
-      "id": "68726",
-      "name": "Pioneer Challenge 32 2026-12-10",
+      "id": "68858",
+      "name": "Modern League 2026-12-18",
+      "format": "modern",
+      "date": "2026-12-18",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68858",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-1811337",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Orzhov Blink",
+          "player": "41krid",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076997"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Grixis Reanimator",
+          "player": "Akosmismus",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077150"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Neobrand",
+          "player": "BENTO_",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077149"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Indomitable Creativity",
+          "player": "Chef_Chuy",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077154"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Affinity",
+          "player": "DiamondAtog",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076995"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Affinity",
+          "player": "el-pollo-lolo",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076994"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "G",
+          "player": "elvin7",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076344"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Izzet Prowess",
+          "player": "Gandelf16",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077152"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Affinity",
+          "count": 2
+        },
+        {
+          "archetype": "G",
+          "count": 1
+        },
+        {
+          "archetype": "Grixis Reanimator",
+          "count": 1
+        },
+        {
+          "archetype": "Indomitable Creativity",
+          "count": 1
+        },
+        {
+          "archetype": "Izzet Prowess",
+          "count": 1
+        },
+        {
+          "archetype": "Neobrand",
+          "count": 1
+        },
+        {
+          "archetype": "Orzhov Blink",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68868",
+      "name": "Pioneer League 2026-12-18",
       "format": "pioneer",
-      "date": "2026-12-10",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68726",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-challenge-32-2026-12-1012861734",
+      "date": "2026-12-18",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68868",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1811353",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "UR",
+          "player": "rdoe14",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076899"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-White Legends",
+          "player": "_Cygnus",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077199"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Mono-White Legends",
+          "count": 1
+        },
+        {
+          "archetype": "UR",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68860",
+      "name": "Standard Challenge 32 2026-12-18",
+      "format": "standard",
+      "date": "2026-12-18",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68860",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-1812862635",
       "winner": {
         "place": "1st",
-        "archetype": "Abzan Greasefang",
-        "player": "rosici0700",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8069920"
+        "archetype": "4c Sacrifice",
+        "player": "rastaf",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8076421"
       },
       "top8": [
         {
           "place": "1st",
-          "archetype": "Abzan Greasefang",
-          "player": "rosici0700",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069920"
+          "archetype": "4c Sacrifice",
+          "player": "rastaf",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076421"
         },
         {
           "place": "2nd",
-          "archetype": "Temur Lessons",
-          "player": "Venom01",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069936"
+          "archetype": "Jund Sacrifice",
+          "player": "SpockVidaLoka",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076441"
         },
         {
           "place": "3rd",
-          "archetype": "Izzet Midrange",
-          "player": "tim96",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069916"
+          "archetype": "Izzet Aggro",
+          "player": "deleon91",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076436"
         },
         {
           "place": "4th",
-          "archetype": "Golgari Midrange",
-          "player": "Arianne",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069909"
+          "archetype": "Azorius Momo",
+          "player": "ejk",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076433"
         },
         {
           "place": "5th",
-          "archetype": "Golgari Midrange",
-          "player": "LucasG1ggs",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069907"
+          "archetype": "4c Control",
+          "player": "peter780108",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076430"
         },
         {
           "place": "6th",
-          "archetype": "Abzan Greasefang",
-          "player": "bomberboss",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069917"
+          "archetype": "Mono-Red Aggro",
+          "player": "__OVC__",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076425"
         },
         {
           "place": "7th",
-          "archetype": "BRG",
-          "player": "SpockVidaLoka",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069923"
+          "archetype": "Azorius Control",
+          "player": "HaramuraNodoka",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076445"
         },
         {
           "place": "8th",
-          "archetype": "Grixis Indomitable Creativity",
-          "player": "renatoaraujo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069910"
+          "archetype": "4c Control",
+          "player": "lvdaslvdas",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076448"
         }
       ],
       "archetypeBreakdown": [
         {
-          "archetype": "Abzan Greasefang",
+          "archetype": "4c Control",
           "count": 2
         },
         {
-          "archetype": "Golgari Midrange",
-          "count": 2
-        },
-        {
-          "archetype": "BRG",
+          "archetype": "4c Sacrifice",
           "count": 1
-        },
-        {
-          "archetype": "Grixis Indomitable Creativity",
-          "count": 1
-        },
-        {
-          "archetype": "Izzet Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Temur Lessons",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68703",
-      "name": "Pioneer League 2026-12-10",
-      "format": "pioneer",
-      "date": "2026-12-10",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68703",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1011353",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Temur Lessons",
-          "player": "Arinsson",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8068982"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "5c Auras",
-          "player": "itstime",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069056"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "5c Auras",
-          "player": "itstime",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069057"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "Golgari Midrange",
-          "player": "Mathilde8",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069058"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "UR",
-          "player": "viritoPP",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069529"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "5c Auras",
-          "count": 2
-        },
-        {
-          "archetype": "Golgari Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Temur Lessons",
-          "count": 1
-        },
-        {
-          "archetype": "UR",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68778",
-      "name": "Liga Standard Rey | Star Trek 01",
-      "format": "standard",
-      "date": "2026-12-10",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68778",
-      "sourceUrl": "https://melee.gg/Tournament/View/516563",
-      "top8": [
-        {
-          "place": "3 - 0",
-          "archetype": "Azorius Control",
-          "player": "Apachelypse",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072335"
-        },
-        {
-          "place": "3 - 1",
-          "archetype": "Boros Aggro",
-          "player": "Wettelm",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072336"
-        },
-        {
-          "place": "2 - 1",
-          "archetype": "Mono-Red Control",
-          "player": "Mortis",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072339"
-        },
-        {
-          "place": "2 - 2",
-          "archetype": "Boros Dragons",
-          "player": "Giltz",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072338"
-        },
-        {
-          "place": "2 - 2",
-          "archetype": "Jeskai Control",
-          "player": "Zer0KVT",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072337"
-        },
-        {
-          "place": "1 - 1",
-          "archetype": "W-U-B-R Control",
-          "player": "Omarcillo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072340"
-        },
-        {
-          "place": "1 - 2",
-          "archetype": "W-U-B-R Control",
-          "player": "aewitch",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072341"
-        },
-        {
-          "place": "1 - 3",
-          "archetype": "Azorius Momo",
-          "player": "r_dvl",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072342"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "W-U-B-R Control",
-          "count": 2
         },
         {
           "archetype": "Azorius Control",
@@ -1997,97 +1149,627 @@
           "count": 1
         },
         {
-          "archetype": "Boros Aggro",
+          "archetype": "Izzet Aggro",
           "count": 1
         },
         {
-          "archetype": "Boros Dragons",
+          "archetype": "Jund Sacrifice",
           "count": 1
         },
         {
-          "archetype": "Jeskai Control",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Red Control",
+          "archetype": "Mono-Red Aggro",
           "count": 1
         }
       ]
     },
     {
-      "id": "68708",
-      "name": "Standard Challenge 16 2026-12-10",
+      "id": "68871",
+      "name": "Standard Challenge 32 2026-12-18",
       "format": "standard",
-      "date": "2026-12-10",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68708",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1012861727",
+      "date": "2026-12-18",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68871",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-1812862640",
       "winner": {
         "place": "1st",
-        "archetype": "WB",
-        "player": "lmly",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8069184"
+        "archetype": "Azorius Momo",
+        "player": "kasa",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8077172"
       },
       "top8": [
         {
           "place": "1st",
-          "archetype": "WB",
-          "player": "lmly",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069184"
+          "archetype": "Azorius Momo",
+          "player": "kasa",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077172"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Izzet Spellementals",
+          "player": "ShadowTitan1",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077176"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Gruul Leyline Aggro",
+          "player": "bugzbugs",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077194"
+        },
+        {
+          "place": "4th",
+          "archetype": "Izzet Mission",
+          "player": "_Falcon_",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077180"
+        },
+        {
+          "place": "5th",
+          "archetype": "Mono-Red Aggro",
+          "player": "Bawer",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077192"
+        },
+        {
+          "place": "6th",
+          "archetype": "Mono-Red Aggro",
+          "player": "Keeney",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077170"
+        },
+        {
+          "place": "7th",
+          "archetype": "Dimir Midrange",
+          "player": "Strongmind",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077191"
+        },
+        {
+          "place": "8th",
+          "archetype": "Jund Sacrifice",
+          "player": "SpockVidaLoka",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077184"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Mono-Red Aggro",
+          "count": 2
+        },
+        {
+          "archetype": "Azorius Momo",
+          "count": 1
+        },
+        {
+          "archetype": "Dimir Midrange",
+          "count": 1
+        },
+        {
+          "archetype": "Gruul Leyline Aggro",
+          "count": 1
+        },
+        {
+          "archetype": "Izzet Mission",
+          "count": 1
+        },
+        {
+          "archetype": "Izzet Spellementals",
+          "count": 1
+        },
+        {
+          "archetype": "Jund Sacrifice",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68857",
+      "name": "Standard League 2026-12-18",
+      "format": "standard",
+      "date": "2026-12-18",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68857",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1811361",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Green Landfall",
+          "player": "Cereza",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076539"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Dimir Control",
+          "player": "gabrylele91",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077025"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Dimir Reanimator",
+          "player": "indianpancake",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076526"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Lifegain",
+          "player": "JestRight",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077256"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Selesnya Aggro",
+          "player": "medvedev",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8077026"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Selesnya Landfall",
+          "player": "MrSauron",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076460"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "BR",
+          "player": "PASCU95",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076342"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Green Landfall",
+          "player": "vaz0000",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076856"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Mono-Green Landfall",
+          "count": 2
+        },
+        {
+          "archetype": "BR",
+          "count": 1
+        },
+        {
+          "archetype": "Dimir Control",
+          "count": 1
+        },
+        {
+          "archetype": "Dimir Reanimator",
+          "count": 1
+        },
+        {
+          "archetype": "Lifegain",
+          "count": 1
+        },
+        {
+          "archetype": "Selesnya Aggro",
+          "count": 1
+        },
+        {
+          "archetype": "Selesnya Landfall",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68852",
+      "name": "Modern Challenge 32 2026-12-17",
+      "format": "modern",
+      "date": "2026-12-17",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68852",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1712862629",
+      "winner": {
+        "place": "1st",
+        "archetype": "Dimir Midrange",
+        "player": "jtl005",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8076057"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Dimir Midrange",
+          "player": "jtl005",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076057"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Amulet Titan",
+          "player": "yPrincipe",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076060"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Boros Energy",
+          "player": "rastaf",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076046"
+        },
+        {
+          "place": "4th",
+          "archetype": "Boros Energy",
+          "player": "novaschin22",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076066"
+        },
+        {
+          "place": "5th",
+          "archetype": "Eldrazi Tron",
+          "player": "Odin2015",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076074"
+        },
+        {
+          "place": "6th",
+          "archetype": "Grixis Reanimator",
+          "player": "JPA93",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076049"
+        },
+        {
+          "place": "7th",
+          "archetype": "Dimir Midrange",
+          "player": "_Falcon_",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076058"
+        },
+        {
+          "place": "8th",
+          "archetype": "Boros Energy",
+          "player": "Sorathrix",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076062"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Boros Energy",
+          "count": 3
+        },
+        {
+          "archetype": "Dimir Midrange",
+          "count": 2
+        },
+        {
+          "archetype": "Amulet Titan",
+          "count": 1
+        },
+        {
+          "archetype": "Eldrazi Tron",
+          "count": 1
+        },
+        {
+          "archetype": "Grixis Reanimator",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68840",
+      "name": "Modern League 2026-12-17",
+      "format": "modern",
+      "date": "2026-12-17",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68840",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-league-2026-12-1711337",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Boros Energy",
+          "player": "albybale93",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075757"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Amulet Titan",
+          "player": "AverageHasteEnjoyer",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075850"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Boros Ponza",
+          "player": "Bolt_Vlitc_O",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076095"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Hammer Time",
+          "player": "CrusherBotBG",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075938"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Orzhov Blink",
+          "player": "darikun",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075732"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Tron",
+          "player": "daviddmtg",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076096"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Tron",
+          "player": "ElasticSalmon",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075939"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "BR",
+          "player": "EthanBird",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075727"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Tron",
+          "count": 2
+        },
+        {
+          "archetype": "Amulet Titan",
+          "count": 1
+        },
+        {
+          "archetype": "Boros Energy",
+          "count": 1
+        },
+        {
+          "archetype": "Boros Ponza",
+          "count": 1
+        },
+        {
+          "archetype": "BR",
+          "count": 1
+        },
+        {
+          "archetype": "Hammer Time",
+          "count": 1
+        },
+        {
+          "archetype": "Orzhov Blink",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68859",
+      "name": "Pioneer Challenge 32 2026-12-17",
+      "format": "pioneer",
+      "date": "2026-12-17",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68859",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-challenge-32-2026-12-1712862633",
+      "winner": {
+        "place": "1st",
+        "archetype": "BRG",
+        "player": "Capitano_CL",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8076351"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "BRG",
+          "player": "Capitano_CL",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076351"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Abzan Greasefang",
+          "player": "musasabi",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076356"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Grixis Indomitable Creativity",
+          "player": "renatoaraujo",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076354"
+        },
+        {
+          "place": "4th",
+          "archetype": "BRG",
+          "player": "SpockVidaLoka",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076369"
+        },
+        {
+          "place": "5th",
+          "archetype": "Mono-Red Aggro",
+          "player": "deleon91",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076366"
+        },
+        {
+          "place": "6th",
+          "archetype": "BRG",
+          "player": "GigaChadSigmaMale",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076374"
+        },
+        {
+          "place": "7th",
+          "archetype": "Temur Lessons",
+          "player": "MyrRetriever",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076371"
+        },
+        {
+          "place": "8th",
+          "archetype": "Temur Lessons",
+          "player": "jtl005",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076367"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "BRG",
+          "count": 3
+        },
+        {
+          "archetype": "Temur Lessons",
+          "count": 2
+        },
+        {
+          "archetype": "Abzan Greasefang",
+          "count": 1
+        },
+        {
+          "archetype": "Grixis Indomitable Creativity",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-Red Aggro",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68839",
+      "name": "Pioneer League 2026-12-17",
+      "format": "pioneer",
+      "date": "2026-12-17",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68839",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1711353",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "WUB",
+          "player": "albert62",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075997"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Red Prowess",
+          "player": "alfonseelric",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075629"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Red Prowess",
+          "player": "brozacG",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075630"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "BRG",
+          "player": "GingerHitman",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075410"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Orzhov Greasefang",
+          "player": "roarmen",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075631"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "UR",
+          "player": "SH00PDAWH00P2",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075998"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "4c Lessons",
+          "player": "surgetemelo",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8076079"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "UB",
+          "player": "toondoslav",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075999"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Mono-Red Prowess",
+          "count": 2
+        },
+        {
+          "archetype": "4c Lessons",
+          "count": 1
+        },
+        {
+          "archetype": "BRG",
+          "count": 1
+        },
+        {
+          "archetype": "Orzhov Greasefang",
+          "count": 1
+        },
+        {
+          "archetype": "UB",
+          "count": 1
+        },
+        {
+          "archetype": "UR",
+          "count": 1
+        },
+        {
+          "archetype": "WUB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68846",
+      "name": "Standard Challenge 16 2026-12-17",
+      "format": "standard",
+      "date": "2026-12-17",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68846",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1712862626",
+      "winner": {
+        "place": "1st",
+        "archetype": "4c Kona",
+        "player": "Mindartis",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8075600"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "4c Kona",
+          "player": "Mindartis",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075600"
         },
         {
           "place": "2nd",
           "archetype": "Izzet Spellementals",
           "player": "Denisevich",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069180"
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075603"
         },
         {
           "place": "3rd",
-          "archetype": "Mono-Green Landfall",
-          "player": "SpottyDog",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069177"
+          "archetype": "Izzet Control",
+          "player": "solaec0501",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075582"
         },
         {
           "place": "4th",
-          "archetype": "Grixis Mission",
-          "player": "ShadowTitan1",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069163"
+          "archetype": "Azorius Momo",
+          "player": "TurkeysAreGreen",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075605"
         },
         {
           "place": "5th",
-          "archetype": "Jeskai Control",
-          "player": "MystikHawk",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069168"
+          "archetype": "4c Control",
+          "player": "Venom01",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075607"
         },
         {
           "place": "6th",
-          "archetype": "Mono-Green Landfall",
-          "player": "HouseOfManaMTG",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069169"
+          "archetype": "4c Control",
+          "player": "choccy_milk",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075590"
         },
         {
           "place": "7th",
-          "archetype": "Jund Sacrifice",
-          "player": "BERNASTORRES",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069158"
+          "archetype": "WURG",
+          "player": "Xsper",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075593"
         },
         {
           "place": "8th",
-          "archetype": "Dimir Reanimator",
-          "player": "SoulStrong",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069160"
+          "archetype": "Azorius Momo",
+          "player": "GigaChadSigmaMale",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075594"
         }
       ],
       "archetypeBreakdown": [
         {
-          "archetype": "Mono-Green Landfall",
+          "archetype": "4c Control",
           "count": 2
         },
         {
-          "archetype": "Dimir Reanimator",
+          "archetype": "Azorius Momo",
+          "count": 2
+        },
+        {
+          "archetype": "4c Kona",
           "count": 1
         },
         {
-          "archetype": "Grixis Mission",
+          "archetype": "Izzet Control",
           "count": 1
         },
         {
@@ -2095,7 +1777,167 @@
           "count": 1
         },
         {
-          "archetype": "Jeskai Control",
+          "archetype": "WURG",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68848",
+      "name": "Standard Challenge 16 2026-12-17",
+      "format": "standard",
+      "date": "2026-12-17",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68848",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1712862628",
+      "winner": {
+        "place": "1st",
+        "archetype": "Selesnya Landfall",
+        "player": "mw_94gA",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8075819"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Selesnya Landfall",
+          "player": "mw_94gA",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075819"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Azorius Momo",
+          "player": "BERNASTORRES",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075816"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Mono-Green Landfall",
+          "player": "Davidowiz",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075843"
+        },
+        {
+          "place": "4th",
+          "archetype": "Izzet Spellementals",
+          "player": "josetorr87",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075822"
+        },
+        {
+          "place": "5th",
+          "archetype": "Lifegain",
+          "player": "bubblywubblytubbler",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075839"
+        },
+        {
+          "place": "6th",
+          "archetype": "Azorius Momo",
+          "player": "Terracotta99",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075832"
+        },
+        {
+          "place": "7th",
+          "archetype": "Selesnya Aggro",
+          "player": "ZYX_Jerry",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075820"
+        },
+        {
+          "place": "8th",
+          "archetype": "4c Reanimator",
+          "player": "Kroge",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075831"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Azorius Momo",
+          "count": 2
+        },
+        {
+          "archetype": "4c Reanimator",
+          "count": 1
+        },
+        {
+          "archetype": "Izzet Spellementals",
+          "count": 1
+        },
+        {
+          "archetype": "Lifegain",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-Green Landfall",
+          "count": 1
+        },
+        {
+          "archetype": "Selesnya Aggro",
+          "count": 1
+        },
+        {
+          "archetype": "Selesnya Landfall",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68838",
+      "name": "Standard League 2026-12-17",
+      "format": "standard",
+      "date": "2026-12-17",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68838",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-league-2026-12-1711361",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "4c Sacrifice",
+          "player": "allllllllllland",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075980"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Green Landfall",
+          "player": "Cereza",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075755"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Green Landfall",
+          "player": "Nagato_Boran",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075628"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Azorius Momo",
+          "player": "NosonosaN",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075847"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Selesnya Aggro",
+          "player": "pcpalhares",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075408"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Jund Sacrifice",
+          "player": "thodoris17",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075788"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Azorius Momo",
+          "player": "_Cygnus",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075409"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Azorius Momo",
+          "count": 2
+        },
+        {
+          "archetype": "Mono-Green Landfall",
+          "count": 2
+        },
+        {
+          "archetype": "4c Sacrifice",
           "count": 1
         },
         {
@@ -2103,72 +1945,422 @@
           "count": 1
         },
         {
-          "archetype": "WB",
+          "archetype": "Selesnya Aggro",
           "count": 1
         }
       ]
     },
     {
-      "id": "68710",
-      "name": "Standard Challenge 16 2026-12-10",
-      "format": "standard",
-      "date": "2026-12-10",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68710",
-      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1012861729",
+      "id": "68829",
+      "name": "Modern Challenge 32 2026-12-16",
+      "format": "modern",
+      "date": "2026-12-16",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68829",
+      "sourceUrl": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1612861784",
       "winner": {
         "place": "1st",
-        "archetype": "Mono-Green Landfall",
-        "player": "morris",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8069386"
+        "archetype": "Boros Energy",
+        "player": "Gavin5499",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8074827"
       },
       "top8": [
         {
           "place": "1st",
-          "archetype": "Mono-Green Landfall",
-          "player": "morris",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069386"
+          "archetype": "Boros Energy",
+          "player": "Gavin5499",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074827"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Boros Burn",
+          "player": "quinniac",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074835"
+        },
+        {
+          "place": "3rd",
+          "archetype": "WU",
+          "player": "nahuel10",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074830"
+        },
+        {
+          "place": "4th",
+          "archetype": "WU",
+          "player": "GigaChadSigmaMale",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074846"
+        },
+        {
+          "place": "5th",
+          "archetype": "Goryo's Vengeance",
+          "player": "peter780108",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074829"
+        },
+        {
+          "place": "6th",
+          "archetype": "Living End",
+          "player": "Clamavus",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074840"
+        },
+        {
+          "place": "7th",
+          "archetype": "Izzet Prowess",
+          "player": "jessy_samek",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074826"
+        },
+        {
+          "place": "8th",
+          "archetype": "Izzet Prowess",
+          "player": "HolaChico",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074851"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Izzet Prowess",
+          "count": 2
+        },
+        {
+          "archetype": "WU",
+          "count": 2
+        },
+        {
+          "archetype": "Boros Burn",
+          "count": 1
+        },
+        {
+          "archetype": "Boros Energy",
+          "count": 1
+        },
+        {
+          "archetype": "Goryo's Vengeance",
+          "count": 1
+        },
+        {
+          "archetype": "Living End",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68828",
+      "name": "Pioneer League 2026-12-16",
+      "format": "pioneer",
+      "date": "2026-12-16",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68828",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1611353",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Orzhov Greasefang",
+          "player": "broflowsky",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074915"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Red Prowess",
+          "player": "carabinid",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074914"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "4c Scapeshift",
+          "player": "Elioda",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075294"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Abzan Greasefang",
+          "player": "Lucaszadra0",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074781"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "BRG",
+          "player": "MisterAsiago",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074916"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-Red Prowess",
+          "player": "Stilletes",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074917"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "4c Lessons",
+          "player": "surgetemelo",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8075351"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Mono-Red Prowess",
+          "count": 2
+        },
+        {
+          "archetype": "4c Lessons",
+          "count": 1
+        },
+        {
+          "archetype": "4c Scapeshift",
+          "count": 1
+        },
+        {
+          "archetype": "Abzan Greasefang",
+          "count": 1
+        },
+        {
+          "archetype": "BRG",
+          "count": 1
+        },
+        {
+          "archetype": "Orzhov Greasefang",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68833",
+      "name": "Standard Challenge 16 2026-12-16",
+      "format": "standard",
+      "date": "2026-12-16",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68833",
+      "sourceUrl": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-1612861785",
+      "winner": {
+        "place": "1st",
+        "archetype": "Azorius Momo",
+        "player": "GigaChadSigmaMale",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8074986"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Azorius Momo",
+          "player": "GigaChadSigmaMale",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074986"
         },
         {
           "place": "2nd",
           "archetype": "Dimir Midrange",
           "player": "Kampo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069397"
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074979"
         },
         {
           "place": "3rd",
-          "archetype": "Jund Sacrifice",
-          "player": "fireflymylove",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069407"
+          "archetype": "Jeskai Momo",
+          "player": "manohito",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074984"
         },
         {
           "place": "4th",
           "archetype": "Mono-Red Aggro",
-          "player": "Keeney",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069385"
+          "player": "N1ghtCrow",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074980"
         },
         {
           "place": "5th",
-          "archetype": "Izzet Spellementals",
-          "player": "lilianna1989",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069401"
+          "archetype": "Jund Sacrifice",
+          "player": "katuo079595",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074976"
         },
         {
           "place": "6th",
-          "archetype": "4c Control",
-          "player": "Malpyrocky",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069394"
+          "archetype": "Azorius Momo",
+          "player": "JonDaBill",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074990"
         },
         {
           "place": "7th",
-          "archetype": "Azorius Momo",
-          "player": "crazythursday",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069406"
+          "archetype": "Lifegain",
+          "player": "bubblywubblytubbler",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074987"
         },
         {
           "place": "8th",
+          "archetype": "Dimir Midrange",
+          "player": "ChuChuMTFKR",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074983"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Azorius Momo",
+          "count": 2
+        },
+        {
+          "archetype": "Dimir Midrange",
+          "count": 2
+        },
+        {
+          "archetype": "Jeskai Momo",
+          "count": 1
+        },
+        {
           "archetype": "Jund Sacrifice",
-          "player": "_Stream",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8069388"
+          "count": 1
+        },
+        {
+          "archetype": "Lifegain",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-Red Aggro",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68810",
+      "name": "Pioneer Challenge 32 2026-12-15",
+      "format": "pioneer",
+      "date": "2026-12-15",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68810",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-challenge-32-2026-12-1512861772",
+      "winner": {
+        "place": "1st",
+        "archetype": "Abzan Greasefang",
+        "player": "cs2376jr",
+        "goldfishUrl": "https://www.mtggoldfish.com/deck/8073804"
+      },
+      "top8": [
+        {
+          "place": "1st",
+          "archetype": "Abzan Greasefang",
+          "player": "cs2376jr",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073804"
+        },
+        {
+          "place": "2nd",
+          "archetype": "Temur Lessons",
+          "player": "Venom01",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073806"
+        },
+        {
+          "place": "3rd",
+          "archetype": "Selesnya Angels",
+          "player": "WhiteNinja",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073807"
+        },
+        {
+          "place": "4th",
+          "archetype": "BRG",
+          "player": "moreno13",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073792"
+        },
+        {
+          "place": "5th",
+          "archetype": "Mono-Red Aggro",
+          "player": "deleon91",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073785"
+        },
+        {
+          "place": "6th",
+          "archetype": "UR",
+          "player": "GigaChadSigmaMale",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073791"
+        },
+        {
+          "place": "7th",
+          "archetype": "Golgari Midrange",
+          "player": "VitorCarvalho01",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073799"
+        },
+        {
+          "place": "8th",
+          "archetype": "Mono-White Humans",
+          "player": "sandydogmtg",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073776"
+        }
+      ],
+      "archetypeBreakdown": [
+        {
+          "archetype": "Abzan Greasefang",
+          "count": 1
+        },
+        {
+          "archetype": "BRG",
+          "count": 1
+        },
+        {
+          "archetype": "Golgari Midrange",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-Red Aggro",
+          "count": 1
+        },
+        {
+          "archetype": "Mono-White Humans",
+          "count": 1
+        },
+        {
+          "archetype": "Selesnya Angels",
+          "count": 1
+        },
+        {
+          "archetype": "Temur Lessons",
+          "count": 1
+        },
+        {
+          "archetype": "UR",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "68801",
+      "name": "Pioneer League 2026-12-15",
+      "format": "pioneer",
+      "date": "2026-12-15",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68801",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1511353",
+      "top8": [
+        {
+          "place": "5 - 0",
+          "archetype": "Jund Sacrifice",
+          "player": "alfonso_666666",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073866"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Orzhov Greasefang",
+          "player": "driftingcool",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073865"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "5c Auras",
+          "player": "ElCucuy",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074762"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "5c Scapeshift",
+          "player": "lethargicarcher",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073918"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Orzhov Greasefang",
+          "player": "Renderizer",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073864"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Jund Sacrifice",
+          "player": "Schiaveto",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073571"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Dimir Aggro",
+          "player": "Strongmind",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073863"
+        },
+        {
+          "place": "5 - 0",
+          "archetype": "Mono-White Humans",
+          "player": "_Cygnus",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8074303"
         }
       ],
       "archetypeBreakdown": [
@@ -2177,157 +2369,63 @@
           "count": 2
         },
         {
-          "archetype": "4c Control",
+          "archetype": "Orzhov Greasefang",
+          "count": 2
+        },
+        {
+          "archetype": "5c Auras",
           "count": 1
         },
         {
-          "archetype": "Azorius Momo",
+          "archetype": "5c Scapeshift",
           "count": 1
         },
         {
-          "archetype": "Dimir Midrange",
+          "archetype": "Dimir Aggro",
           "count": 1
         },
         {
-          "archetype": "Izzet Spellementals",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Green Landfall",
-          "count": 1
-        },
-        {
-          "archetype": "Mono-Red Aggro",
+          "archetype": "Mono-White Humans",
           "count": 1
         }
       ]
     },
     {
-      "id": "68689",
-      "name": "Pioneer League 2026-12-09",
+      "id": "68793",
+      "name": "Pioneer League 2026-12-14",
       "format": "pioneer",
-      "date": "2026-12-09",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68689",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-0911353",
+      "date": "2026-12-14",
+      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68793",
+      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-1411353",
       "top8": [
         {
           "place": "5 - 0",
-          "archetype": "Jund Food",
-          "player": "alfonso_666666",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8068390"
+          "archetype": "Mono-Red Prowess",
+          "player": "alfonseelric",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073043"
         },
         {
           "place": "5 - 0",
-          "archetype": "UB",
-          "player": "Meltiin",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8068128"
+          "archetype": "Dimir Rona Combo",
+          "player": "Cdnewlon",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073365"
         },
         {
           "place": "5 - 0",
-          "archetype": "Golgari Midrange",
-          "player": "MJ_23",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8068536"
+          "archetype": "Orzhov Greasefang",
+          "player": "prideofclan",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8073044"
         },
         {
           "place": "5 - 0",
-          "archetype": "UR",
-          "player": "tim96",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8068239"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Golgari Midrange",
-          "count": 1
-        },
-        {
-          "archetype": "Jund Food",
-          "count": 1
-        },
-        {
-          "archetype": "UB",
-          "count": 1
-        },
-        {
-          "archetype": "UR",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68656",
-      "name": "Pioneer Challenge 32 2026-12-08",
-      "format": "pioneer",
-      "date": "2026-12-08",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68656",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-challenge-32-2026-12-0812860554",
-      "winner": {
-        "place": "1st",
-        "archetype": "Grixis Indomitable Creativity",
-        "player": "MyPotatoes",
-        "goldfishUrl": "https://www.mtggoldfish.com/deck/8067236"
-      },
-      "top8": [
-        {
-          "place": "1st",
-          "archetype": "Grixis Indomitable Creativity",
-          "player": "MyPotatoes",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067236"
-        },
-        {
-          "place": "2nd",
-          "archetype": "WB",
-          "player": "OafMcNamara",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067220"
-        },
-        {
-          "place": "3rd",
           "archetype": "Jund Sacrifice",
-          "player": "Capitano_CL",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067216"
-        },
-        {
-          "place": "4th",
-          "archetype": "G",
-          "player": "sgcyrus",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067214"
-        },
-        {
-          "place": "5th",
-          "archetype": "Simic Scapeshift",
-          "player": "Cachorrowo",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067230"
-        },
-        {
-          "place": "6th",
-          "archetype": "Golgari Midrange",
-          "player": "LucasG1ggs",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067217"
-        },
-        {
-          "place": "7th",
-          "archetype": "Golgari Midrange",
-          "player": "Danielpena397",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067232"
-        },
-        {
-          "place": "8th",
-          "archetype": "Golgari Midrange",
-          "player": "tchuco",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067227"
+          "player": "totemsilence",
+          "goldfishUrl": "https://www.mtggoldfish.com/deck/8072881"
         }
       ],
       "archetypeBreakdown": [
         {
-          "archetype": "Golgari Midrange",
-          "count": 3
-        },
-        {
-          "archetype": "G",
-          "count": 1
-        },
-        {
-          "archetype": "Grixis Indomitable Creativity",
+          "archetype": "Dimir Rona Combo",
           "count": 1
         },
         {
@@ -2335,85 +2433,11 @@
           "count": 1
         },
         {
-          "archetype": "Simic Scapeshift",
+          "archetype": "Mono-Red Prowess",
           "count": 1
         },
         {
-          "archetype": "WB",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68653",
-      "name": "Pioneer League 2026-12-08",
-      "format": "pioneer",
-      "date": "2026-12-08",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68653",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-0811353",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Jund Food",
-          "player": "alfonso_666666",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067099"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "5c Auras",
-          "player": "ElCucuy",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067501"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "4c Lessons",
-          "player": "_Siegfried",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8067539"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "4c Lessons",
-          "count": 1
-        },
-        {
-          "archetype": "5c Auras",
-          "count": 1
-        },
-        {
-          "archetype": "Jund Food",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "68641",
-      "name": "Pioneer League 2026-12-07",
-      "format": "pioneer",
-      "date": "2026-12-07",
-      "goldfishUrl": "https://www.mtggoldfish.com/tournament/68641",
-      "sourceUrl": "https://www.mtgo.com/decklist/pioneer-league-2026-12-0711353",
-      "top8": [
-        {
-          "place": "5 - 0",
-          "archetype": "Temur Lessons",
-          "player": "Arinsson",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8066233"
-        },
-        {
-          "place": "5 - 0",
-          "archetype": "UR",
-          "player": "catgirlmom",
-          "goldfishUrl": "https://www.mtggoldfish.com/deck/8066908"
-        }
-      ],
-      "archetypeBreakdown": [
-        {
-          "archetype": "Temur Lessons",
-          "count": 1
-        },
-        {
-          "archetype": "UR",
+          "archetype": "Orzhov Greasefang",
           "count": 1
         }
       ]
